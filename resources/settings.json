@@ -1,0 +1,17 @@
+{
+  "water_reminder_interval": 60,
+  "break_suggestion_interval": 120,
+  "battery_warning_threshold": 20,
+  "animation_speed": 1.0,
+  "personality_level": "sarcastic",
+  "auto_start": true,
+  "welcome_greeting": true,
+  "chat_frequency": "medium",
+  "monitored_apps": [
+    "Code",
+    "idea",
+    "eclipse",
+    "pycharm",
+    "visualstudio"
+  ]
+}

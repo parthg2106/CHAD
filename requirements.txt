@@ -1,0 +1,8 @@
+PyQt6==6.6.1
+PyQt6-sip==13.6.0
+psutil==5.9.6
+pywin32==306
+python-dotenv==1.0.0
+Pillow==10.1.0
+numpy==1.24.3
+watchdog==3.0.0
